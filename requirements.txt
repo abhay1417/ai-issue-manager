@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+streamlit
+pydantic
+pydantic-settings
+requests
+jira
